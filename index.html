@@ -24,37 +24,21 @@
 
                 <li class="menu-item">
                     <a class="menu-link" onclick="toggleSubmenu(this)">
+                        💾 Bases de Datos
+                        <span class="chevron">▼</span>
+                    </a>
+                    <ul class="submenu">
+                        <li><a class="submenu-link" onclick="filterByModule('0484')">Ver Resultados de Aprendizaje</a></li>
+                    </ul>
+                </li>
+
+                <li class="menu-item">
+                    <a class="menu-link" onclick="toggleSubmenu(this)">
                         💻 Programación
                         <span class="chevron">▼</span>
                     </a>
                     <ul class="submenu">
-                        <li><a class="submenu-link" onclick="filterByTopic('prog-basica')">Fundamentos</a></li>
-                        <li><a class="submenu-link" onclick="filterByTopic('poo')">POO</a></li>
-                        <li><a class="submenu-link" onclick="filterByTopic('estructuras')">Estructuras de Datos</a></li>
-                    </ul>
-                </li>
-
-                <li class="menu-item">
-                    <a class="menu-link" onclick="toggleSubmenu(this)">
-                        🗄️ Bases de Datos
-                        <span class="chevron">▼</span>
-                    </a>
-                    <ul class="submenu">
-                        <li><a class="submenu-link" onclick="filterByTopic('sql')">SQL</a></li>
-                        <li><a class="submenu-link" onclick="filterByTopic('diseno-bd')">Diseño de BD</a></li>
-                        <li><a class="submenu-link" onclick="filterByTopic('consultas')">Consultas Avanzadas</a></li>
-                    </ul>
-                </li>
-
-                <li class="menu-item">
-                    <a class="menu-link" onclick="toggleSubmenu(this)">
-                        🖥️ Sistemas Informáticos
-                        <span class="chevron">▼</span>
-                    </a>
-                    <ul class="submenu">
-                        <li><a class="submenu-link" onclick="filterByTopic('hardware')">Hardware</a></li>
-                        <li><a class="submenu-link" onclick="filterByTopic('so')">Sistemas Operativos</a></li>
-                        <li><a class="submenu-link" onclick="filterByTopic('redes')">Redes</a></li>
+                        <li><a class="submenu-link" onclick="filterByModule('0485')">Ver Resultados de Aprendizaje</a></li>
                     </ul>
                 </li>
 
@@ -64,21 +48,69 @@
                         <span class="chevron">▼</span>
                     </a>
                     <ul class="submenu">
-                        <li><a class="submenu-link" onclick="filterByTopic('html-css')">HTML/CSS</a></li>
-                        <li><a class="submenu-link" onclick="filterByTopic('xml')">XML</a></li>
-                        <li><a class="submenu-link" onclick="filterByTopic('json')">JSON</a></li>
+                        <li><a class="submenu-link" onclick="filterByModule('0373')">Ver Resultados de Aprendizaje</a></li>
                     </ul>
                 </li>
 
                 <li class="menu-item">
                     <a class="menu-link" onclick="toggleSubmenu(this)">
-                        📐 Entornos de Desarrollo
+                        🛠️ Entornos de Desarrollo
                         <span class="chevron">▼</span>
                     </a>
                     <ul class="submenu">
-                        <li><a class="submenu-link" onclick="filterByTopic('git')">Git/GitHub</a></li>
-                        <li><a class="submenu-link" onclick="filterByTopic('ide')">IDEs</a></li>
-                        <li><a class="submenu-link" onclick="filterByTopic('testing')">Testing</a></li>
+                        <li><a class="submenu-link" onclick="filterByModule('0487')">Ver Resultados de Aprendizaje</a></li>
+                    </ul>
+                </li>
+
+                <li class="menu-item">
+                    <a class="menu-link" onclick="toggleSubmenu(this)">
+                        📂 Acceso a Datos
+                        <span class="chevron">▼</span>
+                    </a>
+                    <ul class="submenu">
+                        <li><a class="submenu-link" onclick="filterByModule('0486')">Ver Resultados de Aprendizaje</a></li>
+                    </ul>
+                </li>
+
+                <li class="menu-item">
+                    <a class="menu-link" onclick="toggleSubmenu(this)">
+                        🖥️ Desarrollo de Interfícies
+                        <span class="chevron">▼</span>
+                    </a>
+                    <ul class="submenu">
+                        <li><a class="submenu-link" onclick="filterByModule('0488')">Ver Resultados de Aprendizaje</a></li>
+                    </ul>
+                </li>
+
+                <li class="menu-item">
+                    <a class="menu-link" onclick="toggleSubmenu(this)">
+                        📱 Programación Multimèdia
+                        <span class="chevron">▼</span>
+                    </a>
+                    <ul class="submenu">
+                        <li><a class="submenu-link" onclick="filterByModule('0489')">Ver Resultados de Aprendizaje</a></li>
+                    </ul>
+                </li>
+
+                <li class="menu-item">
+                    <a class="menu-link" onclick="toggleSubmenu(this)">
+                        🌐 Programació de Serveis
+                        <span class="chevron">▼</span>
+                    </a>
+                    <ul class="submenu">
+                        <li><a class="submenu-link" onclick="filterByModule('0490')">Ver Resultados de Aprendizaje</a></li>
+                    </ul>
+                </li>
+
+                <li class="menu-item">
+                    <a class="menu-link" onclick="toggleSubmenu(this)">
+                        🌍 Otros Módulos
+                        <span class="chevron">▼</span>
+                    </a>
+                    <ul class="submenu">
+                        <li><a class="submenu-link" onclick="filterByModule('1665')">Digitalització</a></li>
+                        <li><a class="submenu-link" onclick="filterByModule('1708')">Sostenibilitat</a></li>
+                        <li><a class="submenu-link" onclick="filterByModule('1709')">Itinerari Personal</a></li>
                     </ul>
                 </li>
             </ul>
@@ -87,152 +119,17 @@
         <!-- Main Content -->
         <main class="main-content">
             <div class="header">
-                <h2>Todos los Módulos</h2>
+                <h2 id="main-title">Todos los Módulos</h2>
                 <p>Organiza tu aprendizaje y realiza un seguimiento de tu progreso</p>
             </div>
 
             <div class="cards-grid" id="cardsContainer">
-                <!-- Card Example 1 -->
-                <div class="card" data-topic="prog-basica">
-                    <div class="card-header">
-                        <div>
-                            <h3 class="card-title">Variables y Tipos de Datos</h3>
-                        </div>
-                        <span class="card-badge badge-completed">Completado</span>
-                    </div>
-                    <p class="card-description">
-                        Fundamentos de programación: declaración, inicialización y uso de variables en Java.
-                    </p>
-                    <div class="card-resources">
-                        <a href="#" class="resource-link">📄 Apuntes</a>
-                        <a href="#" class="resource-link">💾 Código</a>
-                    </div>
-                    <div class="progress-container">
-                        <div class="progress-label">Progreso: 100%</div>
-                        <div class="progress-bar">
-                            <div class="progress-fill" style="width: 100%"></div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Card Example 2 -->
-                <div class="card" data-topic="poo">
-                    <div class="card-header">
-                        <div>
-                            <h3 class="card-title">Clases y Objetos</h3>
-                        </div>
-                        <span class="card-badge badge-progress">En Progreso</span>
-                    </div>
-                    <p class="card-description">
-                        Introducción a la Programación Orientada a Objetos: creación de clases, atributos y métodos.
-                    </p>
-                    <div class="card-resources">
-                        <a href="#" class="resource-link">📄 Apuntes</a>
-                        <a href="#" class="resource-link">🎥 Video</a>
-                        <a href="#" class="resource-link">💾 Ejercicios</a>
-                    </div>
-                    <div class="progress-container">
-                        <div class="progress-label">Progreso: 65%</div>
-                        <div class="progress-bar">
-                            <div class="progress-fill" style="width: 65%"></div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Card Example 3 -->
-                <div class="card" data-topic="sql">
-                    <div class="card-header">
-                        <div>
-                            <h3 class="card-title">Consultas SELECT</h3>
-                        </div>
-                        <span class="card-badge badge-progress">En Progreso</span>
-                    </div>
-                    <p class="card-description">
-                        Consultas básicas y avanzadas con SELECT, WHERE, JOIN y subconsultas.
-                    </p>
-                    <div class="card-resources">
-                        <a href="#" class="resource-link">📄 Apuntes</a>
-                        <a href="#" class="resource-link">🔗 Recursos</a>
-                    </div>
-                    <div class="progress-container">
-                        <div class="progress-label">Progreso: 40%</div>
-                        <div class="progress-bar">
-                            <div class="progress-fill" style="width: 40%"></div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Card Example 4 -->
-                <div class="card" data-topic="html-css">
-                    <div class="card-header">
-                        <div>
-                            <h3 class="card-title">Diseño Responsive</h3>
-                        </div>
-                        <span class="card-badge badge-pending">Pendiente</span>
-                    </div>
-                    <p class="card-description">
-                        Técnicas de diseño web adaptativo con media queries, flexbox y grid.
-                    </p>
-                    <div class="card-resources">
-                        <a href="#" class="resource-link">🔗 Añadir recursos</a>
-                    </div>
-                    <div class="progress-container">
-                        <div class="progress-label">Progreso: 0%</div>
-                        <div class="progress-bar">
-                            <div class="progress-fill" style="width: 0%"></div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Card Example 5 -->
-                <div class="card" data-topic="git">
-                    <div class="card-header">
-                        <div>
-                            <h3 class="card-title">Control de Versiones con Git</h3>
-                        </div>
-                        <span class="card-badge badge-completed">Completado</span>
-                    </div>
-                    <p class="card-description">
-                        Comandos básicos de Git: init, add, commit, push, pull, branch y merge.
-                    </p>
-                    <div class="card-resources">
-                        <a href="#" class="resource-link">📄 Cheatsheet</a>
-                        <a href="#" class="resource-link">💾 Repositorio</a>
-                    </div>
-                    <div class="progress-container">
-                        <div class="progress-label">Progreso: 100%</div>
-                        <div class="progress-bar">
-                            <div class="progress-fill" style="width: 100%"></div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Card Example 6 -->
-                <div class="card" data-topic="estructuras">
-                    <div class="card-header">
-                        <div>
-                            <h3 class="card-title">Arrays y Listas</h3>
-                        </div>
-                        <span class="card-badge badge-progress">En Progreso</span>
-                    </div>
-                    <p class="card-description">
-                        Trabajo con estructuras de datos: arrays, ArrayList, recorridos y operaciones comunes.
-                    </p>
-                    <div class="card-resources">
-                        <a href="#" class="resource-link">📄 Apuntes</a>
-                        <a href="#" class="resource-link">💾 Ejemplos</a>
-                    </div>
-                    <div class="progress-container">
-                        <div class="progress-label">Progreso: 50%</div>
-                        <div class="progress-bar">
-                            <div class="progress-fill" style="width: 50%"></div>
-                        </div>
-                    </div>
-                </div>
+                <!-- Cards will be generated dynamically by JavaScript -->
             </div>
         </main>
     </div>
 
+    <script src="data.js"></script>
     <script src="script.js"></script>
 </body>
 </html>
