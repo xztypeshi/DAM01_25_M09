@@ -1,135 +1,105 @@
-<!DOCTYPE html>
-<html lang="es">
+<!doctype html>
+<html lang="ca">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mi Progreso DAM1</title>
-    <link rel="stylesheet" href="styles.css">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Exercicis — ITB</title>
+    <link rel="stylesheet" href="styles.css" />
 </head>
+
 <body>
-    <div class="container">
-        <!-- Sidebar -->
-        <aside class="sidebar">
-            <div class="sidebar-header">
-                <h1>📚 DAM1</h1>
-                <p>Desarrollo de Aplicaciones Multiplataforma</p>
+    <header class="topbar">
+        <div class="wrap topbar__inner">
+            <div class="brand">
+                <div class="brand__dot" aria-hidden="true"></div>
+                <div>
+                    <div class="brand__title">Exercicis</div>
+                    <div class="brand__sub">0373 · 0490</div>
+                </div>
             </div>
 
-            <ul class="menu">
-                <li class="menu-item">
-                    <a class="menu-link active" onclick="showSection('todos')">
-                        📊 Todos los Módulos
-                    </a>
-                </li>
-
-                <li class="menu-item">
-                    <a class="menu-link" onclick="toggleSubmenu(this)">
-                        💾 Bases de Datos
-                        <span class="chevron">▼</span>
-                    </a>
-                    <ul class="submenu">
-                        <li><a class="submenu-link" onclick="filterByModule('0484')">Ver Resultados de Aprendizaje</a></li>
-                    </ul>
-                </li>
-
-                <li class="menu-item">
-                    <a class="menu-link" onclick="toggleSubmenu(this)">
-                        💻 Programación
-                        <span class="chevron">▼</span>
-                    </a>
-                    <ul class="submenu">
-                        <li><a class="submenu-link" onclick="filterByModule('0485')">Ver Resultados de Aprendizaje</a></li>
-                    </ul>
-                </li>
-
-                <li class="menu-item">
-                    <a class="menu-link" onclick="toggleSubmenu(this)">
-                        🎨 Lenguajes de Marcas
-                        <span class="chevron">▼</span>
-                    </a>
-                    <ul class="submenu">
-                        <li><a class="submenu-link" onclick="filterByModule('0373')">Ver Resultados de Aprendizaje</a></li>
-                    </ul>
-                </li>
-
-                <li class="menu-item">
-                    <a class="menu-link" onclick="toggleSubmenu(this)">
-                        🛠️ Entornos de Desarrollo
-                        <span class="chevron">▼</span>
-                    </a>
-                    <ul class="submenu">
-                        <li><a class="submenu-link" onclick="filterByModule('0487')">Ver Resultados de Aprendizaje</a></li>
-                    </ul>
-                </li>
-
-                <li class="menu-item">
-                    <a class="menu-link" onclick="toggleSubmenu(this)">
-                        📂 Acceso a Datos
-                        <span class="chevron">▼</span>
-                    </a>
-                    <ul class="submenu">
-                        <li><a class="submenu-link" onclick="filterByModule('0486')">Ver Resultados de Aprendizaje</a></li>
-                    </ul>
-                </li>
-
-                <li class="menu-item">
-                    <a class="menu-link" onclick="toggleSubmenu(this)">
-                        🖥️ Desarrollo de Interfícies
-                        <span class="chevron">▼</span>
-                    </a>
-                    <ul class="submenu">
-                        <li><a class="submenu-link" onclick="filterByModule('0488')">Ver Resultados de Aprendizaje</a></li>
-                    </ul>
-                </li>
-
-                <li class="menu-item">
-                    <a class="menu-link" onclick="toggleSubmenu(this)">
-                        📱 Programación Multimèdia
-                        <span class="chevron">▼</span>
-                    </a>
-                    <ul class="submenu">
-                        <li><a class="submenu-link" onclick="filterByModule('0489')">Ver Resultados de Aprendizaje</a></li>
-                    </ul>
-                </li>
-
-                <li class="menu-item">
-                    <a class="menu-link" onclick="toggleSubmenu(this)">
-                        🌐 Programació de Serveis
-                        <span class="chevron">▼</span>
-                    </a>
-                    <ul class="submenu">
-                        <li><a class="submenu-link" onclick="filterByModule('0490')">Ver Resultados de Aprendizaje</a></li>
-                    </ul>
-                </li>
-
-                <li class="menu-item">
-                    <a class="menu-link" onclick="toggleSubmenu(this)">
-                        🌍 Otros Módulos
-                        <span class="chevron">▼</span>
-                    </a>
-                    <ul class="submenu">
-                        <li><a class="submenu-link" onclick="filterByModule('1665')">Digitalització</a></li>
-                        <li><a class="submenu-link" onclick="filterByModule('1708')">Sostenibilitat</a></li>
-                        <li><a class="submenu-link" onclick="filterByModule('1709')">Itinerari Personal</a></li>
-                    </ul>
-                </li>
-            </ul>
-        </aside>
-
-        <!-- Main Content -->
-        <main class="main-content">
-            <div class="header">
-                <h2 id="main-title">Todos los Módulos</h2>
-                <p>Organiza tu aprendizaje y realiza un seguimiento de tu progreso</p>
+            <div class="actions">
+                <input id="search" class="input" type="search" placeholder="Cerca per títol, UF, etc." />
+                <button id="btnExport" class="btn btn--ghost" type="button">Exporta JSON</button>
+                <button id="btnDownloadLast" class="btn btn--ghost" type="button">Descargar último JSON</button>
+                <label class="btn btn--ghost" for="importFile" role="button" tabindex="0">Importa JSON</label>
+                <input id="importFile" type="file" accept="application/json" hidden />
+                <button id="btnReset" class="btn btn--danger" type="button">Reset</button>
             </div>
 
-            <div class="cards-grid" id="cardsContainer">
-                <!-- Cards will be generated dynamically by JavaScript -->
-            </div>
-        </main>
-    </div>
+        </div>
+    </header>
 
-    <script src="data.js"></script>
-    <script src="script.js"></script>
+    <main class="wrap">
+        <section id="modules" class="grid"></section>
+
+        <section class="note">
+            <p>
+                Els adjunts es guarden dins <code>localStorage</code> com DataURL, i pot quedar-se sense espai si hi
+                poses molts fitxers grans.
+            </p>
+        </section>
+    </main>
+
+    <!-- Modal -->
+    <dialog id="modal" class="modal">
+        <form method="dialog" class="modal__card">
+            <div class="modal__head">
+                <div>
+                    <div id="modalTitle" class="modal__title">RA</div>
+                    <div id="modalSub" class="modal__sub"></div>
+                </div>
+                <button class="iconbtn" value="cancel" aria-label="Tancar">✕</button>
+            </div>
+
+            <div class="modal__body">
+                <div class="split">
+                    <div class="panel">
+                        <div class="panel__head">
+                            <div class="panel__title">Afegir exercici</div>
+                            <div class="panel__sub">Guarda notes i recursos per aquest RA.</div>
+                        </div>
+
+                        <label class="label">Títol</label>
+                        <input id="exTitle" class="input" type="text" placeholder="Ex: Practica DOM 01" required />
+
+                        <label class="label">Descripció (opcional)</label>
+                        <textarea id="exDesc" class="input" rows="3"
+                            placeholder="Què has fet? Què t'ha costat?"></textarea>
+
+                        <div class="row">
+                            <div class="col">
+                                <label class="label">Data</label>
+                                <input id="exDate" class="input" type="date" />
+                            </div>
+                            <div class="col">
+                                <label class="label">Progrés (0–100)</label>
+                                <input id="exProg" class="input" type="number" min="0" max="100" value="0" />
+                            </div>
+                        </div>
+
+                        <label class="label">Adjunta fitxers (opcional)</label>
+                        <input id="exFiles" class="input" type="file" multiple />
+
+                        <div class="row row--end">
+                            <button id="btnAddExercise" class="btn" type="submit">Afegir</button>
+                        </div>
+                    </div>
+
+                    <div class="panel">
+                        <div class="panel__head">
+                            <div class="panel__title">Exercicis d'aquest RA</div>
+                            <div id="raStats" class="panel__sub"></div>
+                        </div>
+
+                        <div id="exerciseList" class="list"></div>
+                    </div>
+                </div>
+            </div>
+        </form>
+    </dialog>
+
+    <script src="app.js"></script>
 </body>
+
 </html>
